@@ -1,0 +1,31 @@
+﻿store_name,department_name,total_employees,active_employees,terminated_employees,modeled_attrition_rate_pct,attrition_rank_within_store
+ABC Foodmart - Astoria,Finance and Administration,17,8,9,52.94,1
+ABC Foodmart - Astoria,Cashier and Customer Service,96,54,42,43.75,2
+ABC Foodmart - Astoria,Grocery and Stocking,146,92,54,36.99,3
+ABC Foodmart - Astoria,Store Management,16,13,3,18.75,4
+ABC Foodmart - Astoria,Purchasing and Inventory,49,44,5,10.20,5
+ABC Foodmart - Astoria,Fresh Foods,37,35,2,5.41,6
+ABC Foodmart - Bay Ridge,Cashier and Customer Service,72,72,0,0.00,1
+ABC Foodmart - Bay Ridge,Finance and Administration,8,8,0,0.00,1
+ABC Foodmart - Bay Ridge,Fresh Foods,14,14,0,0.00,1
+ABC Foodmart - Bay Ridge,Grocery and Stocking,84,84,0,0.00,1
+ABC Foodmart - Bay Ridge,Purchasing and Inventory,50,50,0,0.00,1
+ABC Foodmart - Bay Ridge,Store Management,16,16,0,0.00,1
+ABC Foodmart - Downtown Brooklyn,Cashier and Customer Service,63,63,0,0.00,1
+ABC Foodmart - Downtown Brooklyn,Finance and Administration,13,13,0,0.00,1
+ABC Foodmart - Downtown Brooklyn,Fresh Foods,29,29,0,0.00,1
+ABC Foodmart - Downtown Brooklyn,Grocery and Stocking,94,94,0,0.00,1
+ABC Foodmart - Downtown Brooklyn,Purchasing and Inventory,31,31,0,0.00,1
+ABC Foodmart - Downtown Brooklyn,Store Management,23,23,0,0.00,1
+ABC Foodmart - Flushing,Finance and Administration,7,4,3,42.86,1
+ABC Foodmart - Flushing,Cashier and Customer Service,117,69,48,41.03,2
+ABC Foodmart - Flushing,Grocery and Stocking,150,95,55,36.67,3
+ABC Foodmart - Flushing,Fresh Foods,29,22,7,24.14,4
+ABC Foodmart - Flushing,Purchasing and Inventory,50,43,7,14.00,5
+ABC Foodmart - Flushing,Store Management,27,25,2,7.41,6
+ABC Foodmart - Williamsburg,Cashier and Customer Service,61,61,0,0.00,1
+ABC Foodmart - Williamsburg,Finance and Administration,7,7,0,0.00,1
+ABC Foodmart - Williamsburg,Fresh Foods,22,22,0,0.00,1
+ABC Foodmart - Williamsburg,Grocery and Stocking,77,77,0,0.00,1
+ABC Foodmart - Williamsburg,Purchasing and Inventory,45,45,0,0.00,1
+ABC Foodmart - Williamsburg,Store Management,20,20,0,0.00,1

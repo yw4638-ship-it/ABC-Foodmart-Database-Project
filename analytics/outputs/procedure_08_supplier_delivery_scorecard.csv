@@ -1,0 +1,15 @@
+﻿supplier_name,delivered_lines,on_time_lines,on_time_rate_pct,ordered_units,accepted_units,accepted_fill_rate_pct,rejected_units,supplier_performance_rank
+Baldor Specialty Foods,70,42,60.00,3666,3638,99.24,0,1
+S. Bertram Foods,70,42,60.00,4626,4564,98.66,0,2
+ABC Modeled General Merchandise Distributor,70,42,60.00,4584,4514,98.47,0,3
+Universal Coffee Corp,70,42,60.00,3300,3209,97.24,15,4
+FoodCo,70,42,60.00,3942,3828,97.11,21,5
+US Foods,70,42,60.00,3720,3606,96.94,9,6
+Teri Nichols,70,42,60.00,5418,5215,96.25,39,7
+ABC Modeled Household and Personal Care Supply,60,36,60.00,3918,3758,95.92,31,8
+Cardinal Foods,70,42,60.00,3852,3692,95.85,24,9
+Whitsons Culinary Group,70,42,60.00,4002,3794,94.80,38,10
+Driscoll Foods Food Service / Metropolitan Foods Inc.,70,42,60.00,3516,3325,94.57,29,11
+Cream O Land,70,42,60.00,4518,4272,94.56,42,12
+Grocery Haulers Inc.,70,42,60.00,5676,5366,94.54,63,13
+DiCarlo Food Service,60,36,60.00,2982,2811,94.27,28,14

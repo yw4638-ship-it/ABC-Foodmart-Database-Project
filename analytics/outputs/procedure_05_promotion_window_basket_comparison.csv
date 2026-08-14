@@ -1,0 +1,13 @@
+﻿promotion_name,start_date,end_date,discount_type,discount_value,promoted_transactions,non_promoted_transactions,promoted_average_gross_basket,non_promoted_average_gross_basket,promoted_average_net_basket,descriptive_gross_basket_lift_pct,total_discount_cost
+New Year Fresh Start Sale,2014-01-01,2014-01-31,PERCENTAGE,10.00,211,454,9.78,10.64,8.80,-8.08,206.24
+Spring Cleaning Household Sale,2014-03-01,2014-03-31,PERCENTAGE,15.00,179,429,10.47,10.00,8.90,4.70,281.02
+$5 Off $50 Purchase,2014-05-01,2014-05-31,FIXED_AMOUNT,5.00,212,499,10.09,9.81,5.17,2.79,1042.86
+Summer Grilling Sale,2014-07-01,2014-07-31,PERCENTAGE,12.00,189,490,10.18,10.17,8.95,0.03,230.74
+Back to School Pantry Sale,2014-09-01,2014-09-30,PERCENTAGE,10.00,200,451,10.53,10.16,9.47,3.63,210.46
+Thanksgiving Feast Sale,2014-11-01,2014-11-30,PERCENTAGE,15.00,208,439,10.15,9.98,8.63,1.69,316.76
+New Year Fresh Start Sale - 2015,2015-01-01,2015-01-31,PERCENTAGE,10.00,179,443,13.32,13.97,11.99,-4.63,238.45
+$10 Off $75 Purchase,2015-03-01,2015-03-31,FIXED_AMOUNT,10.00,161,412,15.85,13.85,6.75,14.47,1464.73
+Memorial Day BBQ Sale,2015-05-15,2015-05-31,PERCENTAGE,18.00,97,242,14.88,13.69,12.20,8.72,259.84
+Summer Grilling Sale - 2015,2015-07-01,2015-07-31,PERCENTAGE,12.00,170,408,14.12,13.82,12.43,2.22,288.01
+Back to School Pantry Sale - 2015,2015-09-01,2015-09-30,PERCENTAGE,10.00,177,371,13.61,13.19,12.25,3.18,240.77
+Thanksgiving Feast Sale - 2015,2015-11-01,2015-11-30,PERCENTAGE,15.00,192,412,12.79,13.90,10.87,-7.97,368.33

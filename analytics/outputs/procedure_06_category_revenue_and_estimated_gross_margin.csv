@@ -1,0 +1,31 @@
+﻿store_name,category_name,units_sold,gross_item_sales,estimated_cogs,estimated_gross_margin,estimated_margin_pct,margin_rank_within_store
+ABC Foodmart - Astoria,Dairy,4238,18701.97,12108.49,6593.48,35.26,1
+ABC Foodmart - Astoria,Meat & Seafood,2149,15890.35,10538.86,5351.49,33.68,2
+ABC Foodmart - Astoria,Bakery,2216,10938.35,7182.93,3755.42,34.33,3
+ABC Foodmart - Astoria,Produce,3673,9866.19,6505.55,3360.64,34.06,4
+ABC Foodmart - Astoria,Beer,685,8044.39,4992.95,3051.44,37.93,5
+ABC Foodmart - Astoria,Household & Cleaning,910,7363.02,4993.15,2369.87,32.19,6
+ABC Foodmart - Astoria,Beverages,2029,5485.94,3614.14,1871.80,34.12,7
+ABC Foodmart - Astoria,Pantry & Dry Goods,1048,3448.56,2279.49,1169.07,33.90,8
+ABC Foodmart - Astoria,Snacks & Candy,841,2889.98,1911.10,978.88,33.87,9
+ABC Foodmart - Astoria,Frozen Foods,340,1691.91,1149.86,542.05,32.04,10
+ABC Foodmart - Astoria,Pet Care,184,1351.22,882.37,468.85,34.70,11
+ABC Foodmart - Astoria,Personal Care,183,1033.40,702.97,330.43,31.98,12
+ABC Foodmart - Astoria,Home & Garden,112,838.69,542.09,296.60,35.36,13
+ABC Foodmart - Astoria,Paper & Sundries,324,597.44,362.28,235.16,39.36,14
+ABC Foodmart - Astoria,Other,49,196.98,135.73,61.25,31.09,15
+ABC Foodmart - Flushing,Dairy,4373,19369.70,12556.32,6813.38,35.18,1
+ABC Foodmart - Flushing,Meat & Seafood,2135,15682.96,10383.17,5299.79,33.79,2
+ABC Foodmart - Flushing,Bakery,2144,10606.84,6985.51,3621.33,34.14,3
+ABC Foodmart - Flushing,Produce,3707,10044.32,6637.32,3407.00,33.92,4
+ABC Foodmart - Flushing,Beer,719,8473.64,5263.21,3210.43,37.89,5
+ABC Foodmart - Flushing,Household & Cleaning,891,7120.10,4830.94,2289.16,32.15,6
+ABC Foodmart - Flushing,Beverages,2026,5461.57,3596.36,1865.21,34.15,7
+ABC Foodmart - Flushing,Pantry & Dry Goods,1110,3648.17,2403.53,1244.64,34.12,8
+ABC Foodmart - Flushing,Snacks & Candy,861,2966.88,1960.24,1006.64,33.93,9
+ABC Foodmart - Flushing,Frozen Foods,326,1643.37,1111.20,532.17,32.38,10
+ABC Foodmart - Flushing,Pet Care,145,1023.78,676.07,347.71,33.96,11
+ABC Foodmart - Flushing,Personal Care,192,984.76,672.16,312.60,31.74,12
+ABC Foodmart - Flushing,Paper & Sundries,351,644.28,390.78,253.50,39.35,13
+ABC Foodmart - Flushing,Home & Garden,92,705.85,458.05,247.80,35.11,14
+ABC Foodmart - Flushing,Other,57,229.14,157.89,71.25,31.09,15

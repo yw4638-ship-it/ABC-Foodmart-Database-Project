@@ -1,0 +1,167 @@
+﻿store_name,product_name,category_name,quantity_in_stock,reorder_level,average_monthly_units,preferred_supplier,lead_time_days,minimum_order_quantity,estimated_days_of_cover,suggested_order_quantity
+ABC Foodmart - Astoria,make up remover,Personal Care,13,27,0.00,ABC Modeled Household and Personal Care Supply,3,24,,24
+ABC Foodmart - Astoria,tea,Beverages,0,34,1.46,Teri Nichols,2,18,0.0,36
+ABC Foodmart - Flushing,beef,Meat & Seafood,0,33,10.33,Cream O Land,3,12,0.0,36
+ABC Foodmart - Astoria,curd cheese,Dairy,0,31,1.47,Cardinal Foods,6,12,0.0,36
+ABC Foodmart - Astoria,female sanitary products,Personal Care,0,28,1.64,ABC Modeled General Merchandise Distributor,5,18,0.0,36
+ABC Foodmart - Flushing,vinegar,Pantry & Dry Goods,0,27,1.59,Grocery Haulers Inc.,3,24,0.0,48
+ABC Foodmart - Flushing,frozen meals,Frozen Foods,0,22,4.88,Baldor Specialty Foods,6,12,0.0,24
+ABC Foodmart - Flushing,tropical fruit,Produce,4,37,20.92,Universal Coffee Corp,6,12,5.7,48
+ABC Foodmart - Astoria,specialty chocolate,Snacks & Candy,1,14,4.83,DiCarlo Food Service,3,18,6.2,18
+ABC Foodmart - Flushing,soda,Beverages,8,37,31.58,US Foods,3,6,7.6,36
+ABC Foodmart - Astoria,shopping bags,Household & Cleaning,4,20,15.29,ABC Modeled Household and Personal Care Supply,5,24,7.8,24
+ABC Foodmart - Astoria,other vegetables,Produce,12,38,39.29,Universal Coffee Corp,4,24,9.2,48
+ABC Foodmart - Flushing,newspapers,Paper & Sundries,4,19,13.00,ABC Modeled General Merchandise Distributor,5,6,9.2,18
+ABC Foodmart - Flushing,whole milk,Dairy,18,26,53.08,Driscoll Foods Food Service / Metropolitan Foods Inc.,3,24,10.2,24
+ABC Foodmart - Flushing,yogurt,Dairy,10,27,29.00,Baldor Specialty Foods,5,6,10.3,24
+ABC Foodmart - Astoria,specialty bar,Snacks & Candy,2,12,4.39,FoodCo,6,6,13.7,12
+ABC Foodmart - Astoria,curd,Dairy,5,30,10.50,S. Bertram Foods,3,6,14.3,30
+ABC Foodmart - Flushing,mayonnaise,Pantry & Dry Goods,1,13,2.11,Baldor Specialty Foods,7,18,14.3,18
+ABC Foodmart - Flushing,root vegetables,Produce,12,40,24.21,Whitsons Culinary Group,2,18,14.9,36
+ABC Foodmart - Flushing,dessert,Pantry & Dry Goods,4,22,7.54,S. Bertram Foods,7,6,15.9,24
+ABC Foodmart - Astoria,instant coffee,Beverages,1,31,1.75,S. Bertram Foods,2,24,17.1,48
+ABC Foodmart - Astoria,onions,Produce,4,35,6.83,FoodCo,2,6,17.6,36
+ABC Foodmart - Flushing,candy,Snacks & Candy,3,14,4.71,S. Bertram Foods,6,24,19.1,24
+ABC Foodmart - Flushing,sugar,Pantry & Dry Goods,4,19,5.71,Cream O Land,5,24,21.0,24
+ABC Foodmart - Flushing,chocolate,Snacks & Candy,5,23,6.92,FoodCo,6,6,21.7,24
+ABC Foodmart - Astoria,hygiene articles,Personal Care,3,17,4.00,ABC Modeled Household and Personal Care Supply,5,12,22.5,24
+ABC Foodmart - Astoria,soda,Beverages,25,37,31.50,US Foods,3,6,23.8,18
+ABC Foodmart - Flushing,tidbits,Snacks & Candy,1,23,1.22,Teri Nichols,3,24,24.5,24
+ABC Foodmart - Flushing,long life bakery product,Bakery,5,38,5.75,Cardinal Foods,5,18,26.1,36
+ABC Foodmart - Astoria,tropical fruit,Produce,21,37,22.08,Universal Coffee Corp,6,12,28.5,24
+ABC Foodmart - Astoria,roll products,Bakery,2,38,2.05,Whitsons Culinary Group,6,6,29.3,42
+ABC Foodmart - Astoria,bags,Household & Cleaning,1,18,1.00,ABC Modeled General Merchandise Distributor,3,18,30.0,18
+ABC Foodmart - Astoria,salad dressing,Pantry & Dry Goods,1,13,1.00,US Foods,3,6,30.0,18
+ABC Foodmart - Astoria,whipped/sour cream,Dairy,14,24,13.83,Universal Coffee Corp,4,12,30.4,12
+ABC Foodmart - Astoria,yogurt,Dairy,27,27,26.58,Baldor Specialty Foods,5,6,30.5,6
+ABC Foodmart - Astoria,UHT-milk,Dairy,7,26,6.79,Baldor Specialty Foods,7,18,30.9,36
+ABC Foodmart - Flushing,rolls/buns,Bakery,37,39,35.25,FoodCo,5,12,31.5,12
+ABC Foodmart - Astoria,canned beer,Beer,15,15,14.25,S. Bertram Foods,7,6,31.6,6
+ABC Foodmart - Flushing,pastry,Bakery,20,24,16.63,Grocery Haulers Inc.,2,18,36.1,18
+ABC Foodmart - Flushing,chocolate marshmallow,Snacks & Candy,2,24,1.65,Universal Coffee Corp,6,12,36.4,24
+ABC Foodmart - Astoria,margarine,Dairy,12,24,9.75,Cardinal Foods,2,12,36.9,24
+ABC Foodmart - Flushing,berries,Produce,9,34,6.79,Baldor Specialty Foods,3,18,39.8,36
+ABC Foodmart - Flushing,Instant food products,Pantry & Dry Goods,3,13,2.17,Driscoll Foods Food Service / Metropolitan Foods Inc.,5,12,41.5,12
+ABC Foodmart - Astoria,root vegetables,Produce,29,40,20.42,Whitsons Culinary Group,2,18,42.6,18
+ABC Foodmart - Flushing,pork,Meat & Seafood,18,30,12.50,Cream O Land,6,6,43.2,18
+ABC Foodmart - Astoria,salty snack,Snacks & Candy,8,15,5.50,Baldor Specialty Foods,7,18,43.6,18
+ABC Foodmart - Astoria,cream cheese,Dairy,10,29,6.83,DiCarlo Food Service,6,24,43.9,24
+ABC Foodmart - Astoria,beef,Meat & Seafood,17,33,11.17,Cream O Land,3,12,45.7,24
+ABC Foodmart - Flushing,sweet spreads,Pantry & Dry Goods,3,20,1.94,US Foods,3,6,46.5,18
+ABC Foodmart - Flushing,frozen fish,Meat & Seafood,4,32,2.48,DiCarlo Food Service,2,24,48.5,48
+ABC Foodmart - Flushing,pip fruit,Produce,27,28,16.38,FoodCo,6,18,49.5,18
+ABC Foodmart - Flushing,coffee,Beverages,18,24,10.08,Driscoll Foods Food Service / Metropolitan Foods Inc.,2,18,53.6,18
+ABC Foodmart - Flushing,bottled water,Beverages,36,37,19.42,Baldor Specialty Foods,6,12,55.6,12
+ABC Foodmart - Flushing,citrus fruit,Produce,32,37,17.17,Baldor Specialty Foods,5,18,55.9,18
+ABC Foodmart - Flushing,canned fish,Meat & Seafood,5,28,2.65,Whitsons Culinary Group,7,12,56.6,24
+ABC Foodmart - Flushing,domestic eggs,Dairy,22,39,11.42,FoodCo,3,12,57.8,24
+ABC Foodmart - Flushing,cookware,Household & Cleaning,2,15,1.00,ABC Modeled Household and Personal Care Supply,5,12,60.0,24
+ABC Foodmart - Astoria,oil,Pantry & Dry Goods,9,22,4.26,Cream O Land,5,24,63.4,24
+ABC Foodmart - Flushing,specialty bar,Snacks & Candy,10,12,4.54,FoodCo,6,6,66.1,6
+ABC Foodmart - Flushing,pickled vegetables,Produce,7,27,3.14,Cardinal Foods,4,12,67.0,24
+ABC Foodmart - Astoria,ketchup,Pantry & Dry Goods,3,21,1.33,DiCarlo Food Service,2,12,67.5,24
+ABC Foodmart - Flushing,fruit/vegetable juice,Beverages,24,37,10.58,S. Bertram Foods,3,6,68.0,18
+ABC Foodmart - Flushing,napkins,Household & Cleaning,16,18,6.79,ABC Modeled Household and Personal Care Supply,5,24,70.7,24
+ABC Foodmart - Flushing,skin care,Personal Care,4,21,1.67,ABC Modeled General Merchandise Distributor,5,6,72.0,18
+ABC Foodmart - Astoria,hard cheese,Dairy,13,25,5.22,Cream O Land,3,12,74.7,24
+ABC Foodmart - Flushing,specialty chocolate,Snacks & Candy,13,14,5.17,DiCarlo Food Service,3,18,75.5,18
+ABC Foodmart - Astoria,ham,Meat & Seafood,14,40,5.48,Driscoll Foods Food Service / Metropolitan Foods Inc.,5,24,76.7,48
+ABC Foodmart - Flushing,chicken,Meat & Seafood,23,34,8.96,Teri Nichols,3,24,77.0,24
+ABC Foodmart - Flushing,artif. sweetener,Pantry & Dry Goods,3,16,1.17,FoodCo,6,6,77.1,18
+ABC Foodmart - Flushing,finished products,Pantry & Dry Goods,5,12,1.94,Teri Nichols,3,24,77.4,24
+ABC Foodmart - Flushing,organic products,Pantry & Dry Goods,4,24,1.50,Driscoll Foods Food Service / Metropolitan Foods Inc.,5,12,80.0,24
+ABC Foodmart - Flushing,chewing gum,Snacks & Candy,11,21,4.13,Baldor Specialty Foods,7,18,80.0,18
+ABC Foodmart - Astoria,detergent,Household & Cleaning,8,23,2.96,ABC Modeled Household and Personal Care Supply,7,12,81.1,24
+ABC Foodmart - Astoria,chocolate,Snacks & Candy,22,23,7.96,FoodCo,6,6,82.9,6
+ABC Foodmart - Flushing,photo/film,Paper & Sundries,6,14,2.17,ABC Modeled General Merchandise Distributor,5,6,83.1,12
+ABC Foodmart - Astoria,baking powder,Pantry & Dry Goods,8,19,2.87,Grocery Haulers Inc.,3,24,83.6,24
+ABC Foodmart - Flushing,dog food,Pet Care,5,26,1.79,ABC Modeled General Merchandise Distributor,3,6,83.8,24
+ABC Foodmart - Astoria,dessert,Pantry & Dry Goods,21,22,7.29,S. Bertram Foods,7,6,86.4,6
+ABC Foodmart - Flushing,flour,Pantry & Dry Goods,10,14,3.39,DiCarlo Food Service,2,12,88.5,12
+ABC Foodmart - Flushing,hamburger meat,Meat & Seafood,19,24,6.38,Cardinal Foods,3,6,89.4,6
+ABC Foodmart - Astoria,frozen meals,Frozen Foods,17,22,5.63,Baldor Specialty Foods,6,12,90.7,12
+ABC Foodmart - Astoria,pot plants,Home & Garden,8,19,2.54,ABC Modeled Household and Personal Care Supply,5,12,94.4,12
+ABC Foodmart - Astoria,domestic eggs,Dairy,39,39,12.17,FoodCo,3,12,96.2,12
+ABC Foodmart - Flushing,pet care,Pet Care,6,13,1.83,ABC Modeled Household and Personal Care Supply,5,24,98.2,24
+ABC Foodmart - Flushing,ice cream,Frozen Foods,17,18,5.13,S. Bertram Foods,7,18,99.4,18
+ABC Foodmart - Flushing,grapes,Produce,15,38,4.46,Cardinal Foods,6,12,100.9,24
+ABC Foodmart - Flushing,flower soil/fertilizer,Home & Garden,6,16,1.75,ABC Modeled Household and Personal Care Supply,5,24,102.9,24
+ABC Foodmart - Flushing,zwieback,Bakery,6,28,1.72,Grocery Haulers Inc.,3,12,104.5,24
+ABC Foodmart - Flushing,beverages,Beverages,18,35,5.17,US Foods,2,24,104.5,24
+ABC Foodmart - Flushing,soups,Pantry & Dry Goods,5,28,1.38,Teri Nichols,3,24,109.1,24
+ABC Foodmart - Flushing,flower (seeds),Home & Garden,6,15,1.65,ABC Modeled General Merchandise Distributor,3,18,109.3,18
+ABC Foodmart - Astoria,frozen dessert,Frozen Foods,8,19,2.13,Teri Nichols,4,18,112.7,18
+ABC Foodmart - Astoria,berries,Produce,26,34,6.83,Baldor Specialty Foods,3,18,114.1,18
+ABC Foodmart - Flushing,frozen vegetables,Produce,33,36,8.46,Teri Nichols,3,24,117.0,24
+ABC Foodmart - Astoria,long life bakery product,Bakery,22,38,5.46,Cardinal Foods,5,18,120.9,18
+ABC Foodmart - Flushing,soap,Personal Care,5,24,1.22,ABC Modeled Household and Personal Care Supply,3,24,122.7,24
+ABC Foodmart - Flushing,meat spreads,Meat & Seafood,6,27,1.46,US Foods,7,6,123.2,24
+ABC Foodmart - Astoria,cake bar,Bakery,10,24,2.16,Whitsons Culinary Group,3,12,139.0,24
+ABC Foodmart - Flushing,semi-finished bread,Bakery,17,31,3.57,Cardinal Foods,7,18,143.0,18
+ABC Foodmart - Flushing,candles,Household & Cleaning,8,13,1.67,ABC Modeled General Merchandise Distributor,3,18,144.0,18
+ABC Foodmart - Flushing,cat food,Pet Care,17,19,3.39,ABC Modeled General Merchandise Distributor,3,6,150.4,6
+ABC Foodmart - Flushing,popcorn,Snacks & Candy,8,17,1.53,Cream O Land,5,24,156.5,24
+ABC Foodmart - Flushing,condensed milk,Dairy,13,25,2.45,Baldor Specialty Foods,4,24,158.9,24
+ABC Foodmart - Astoria,salt,Pantry & Dry Goods,12,14,2.25,Driscoll Foods Food Service / Metropolitan Foods Inc.,5,12,160.0,12
+ABC Foodmart - Flushing,seasonal products,Other,14,18,2.59,ABC Modeled Household and Personal Care Supply,3,12,162.1,12
+ABC Foodmart - Astoria,mustard,Pantry & Dry Goods,14,17,2.55,Universal Coffee Corp,7,18,164.7,18
+ABC Foodmart - Astoria,nuts/prunes,Snacks & Candy,9,21,1.64,Whitsons Culinary Group,2,18,165.0,18
+ABC Foodmart - Flushing,dishes,Household & Cleaning,16,25,2.87,ABC Modeled Household and Personal Care Supply,3,24,167.3,24
+ABC Foodmart - Astoria,cling film/bags,Household & Cleaning,10,27,1.79,ABC Modeled General Merchandise Distributor,5,6,167.6,18
+ABC Foodmart - Flushing,canned vegetables,Produce,11,30,1.95,Teri Nichols,5,24,169.2,24
+ABC Foodmart - Astoria,decalcifier,Household & Cleaning,6,20,1.00,ABC Modeled General Merchandise Distributor,3,18,180.0,18
+ABC Foodmart - Astoria,rubbing alcohol,Household & Cleaning,6,12,1.00,ABC Modeled Household and Personal Care Supply,3,24,180.0,24
+ABC Foodmart - Flushing,pasta,Pantry & Dry Goods,19,28,3.04,DiCarlo Food Service,2,12,187.3,12
+ABC Foodmart - Astoria,beverages,Beverages,35,35,5.52,US Foods,2,24,190.2,24
+ABC Foodmart - Astoria,grapes,Produce,32,38,4.71,Cardinal Foods,6,12,203.9,12
+ABC Foodmart - Flushing,canned fruit,Produce,8,29,1.14,Driscoll Foods Food Service / Metropolitan Foods Inc.,2,18,210.0,36
+ABC Foodmart - Flushing,honey,Pantry & Dry Goods,10,15,1.40,Cream O Land,5,24,214.3,24
+ABC Foodmart - Astoria,specialty fat,Pantry & Dry Goods,12,15,1.67,Grocery Haulers Inc.,3,24,216.0,24
+ABC Foodmart - Flushing,cereals,Pantry & Dry Goods,14,20,1.91,Driscoll Foods Food Service / Metropolitan Foods Inc.,5,12,220.0,12
+ABC Foodmart - Astoria,cooking chocolate,Pantry & Dry Goods,9,14,1.20,US Foods,3,6,225.0,6
+ABC Foodmart - Flushing,specialty cheese,Dairy,13,25,1.71,FoodCo,7,12,228.6,24
+ABC Foodmart - Flushing,processed cheese,Dairy,24,34,3.14,Baldor Specialty Foods,3,6,229.6,12
+ABC Foodmart - Astoria,pickled vegetables,Produce,24,27,3.10,Cardinal Foods,4,12,232.6,12
+ABC Foodmart - Flushing,salad dressing,Pantry & Dry Goods,11,13,1.33,US Foods,3,6,247.5,6
+ABC Foodmart - Astoria,frozen fruits,Produce,10,33,1.20,Baldor Specialty Foods,5,6,250.0,24
+ABC Foodmart - Astoria,frozen fish,Meat & Seafood,21,32,2.50,DiCarlo Food Service,2,24,252.0,24
+ABC Foodmart - Flushing,potato products,Frozen Foods,12,20,1.43,US Foods,5,18,252.0,18
+ABC Foodmart - Astoria,vinegar,Pantry & Dry Goods,17,27,2.00,Grocery Haulers Inc.,3,24,255.0,24
+ABC Foodmart - Astoria,spices,Pantry & Dry Goods,12,17,1.40,Cardinal Foods,4,12,257.1,12
+ABC Foodmart - Astoria,house keeping products,Household & Cleaning,13,16,1.40,ABC Modeled General Merchandise Distributor,3,6,278.6,6
+ABC Foodmart - Astoria,chocolate marshmallow,Snacks & Candy,19,24,2.00,Universal Coffee Corp,6,12,285.0,12
+ABC Foodmart - Flushing,herbs,Produce,26,26,2.73,Baldor Specialty Foods,3,18,286.0,18
+ABC Foodmart - Astoria,bathroom cleaner,Household & Cleaning,15,20,1.57,ABC Modeled General Merchandise Distributor,5,6,286.4,6
+ABC Foodmart - Astoria,canned fish,Meat & Seafood,22,28,2.29,Whitsons Culinary Group,7,12,288.0,12
+ABC Foodmart - Flushing,kitchen utensil,Household & Cleaning,10,23,1.00,ABC Modeled Household and Personal Care Supply,5,24,300.0,24
+ABC Foodmart - Astoria,nut snack,Snacks & Candy,13,20,1.30,Cardinal Foods,4,12,300.0,12
+ABC Foodmart - Astoria,abrasive cleaner,Household & Cleaning,11,15,1.09,ABC Modeled Household and Personal Care Supply,7,24,302.5,24
+ABC Foodmart - Astoria,hair spray,Personal Care,12,27,1.17,ABC Modeled General Merchandise Distributor,3,18,308.6,18
+ABC Foodmart - Flushing,organic sausage,Meat & Seafood,16,37,1.50,Whitsons Culinary Group,6,18,320.0,36
+ABC Foodmart - Astoria,sauces,Pantry & Dry Goods,16,16,1.50,Teri Nichols,3,24,320.0,24
+ABC Foodmart - Flushing,specialty vegetables,Produce,13,28,1.20,Baldor Specialty Foods,7,6,325.0,18
+ABC Foodmart - Astoria,cleaner,Household & Cleaning,13,26,1.18,ABC Modeled Household and Personal Care Supply,5,24,330.0,24
+ABC Foodmart - Astoria,kitchen towels,Household & Cleaning,13,22,1.18,ABC Modeled General Merchandise Distributor,3,18,330.0,18
+ABC Foodmart - Astoria,dog food,Pet Care,22,26,1.94,ABC Modeled General Merchandise Distributor,3,6,340.0,6
+ABC Foodmart - Flushing,snack products,Snacks & Candy,15,23,1.30,Whitsons Culinary Group,2,18,346.2,18
+ABC Foodmart - Astoria,sweet spreads,Pantry & Dry Goods,20,20,1.73,US Foods,3,6,347.4,6
+ABC Foodmart - Astoria,softener,Household & Cleaning,16,27,1.33,ABC Modeled General Merchandise Distributor,5,18,360.0,18
+ABC Foodmart - Flushing,baby cosmetics,Personal Care,12,17,1.00,ABC Modeled Household and Personal Care Supply,3,12,360.0,12
+ABC Foodmart - Astoria,canned vegetables,Produce,28,30,2.26,Teri Nichols,5,24,371.2,24
+ABC Foodmart - Astoria,cream,Dairy,15,28,1.20,FoodCo,4,18,375.0,18
+ABC Foodmart - Astoria,tidbits,Snacks & Candy,18,23,1.38,Teri Nichols,3,24,392.7,24
+ABC Foodmart - Astoria,soups,Pantry & Dry Goods,22,28,1.63,Teri Nichols,3,24,406.2,24
+ABC Foodmart - Flushing,liver loaf,Meat & Seafood,20,37,1.44,DiCarlo Food Service,6,12,415.4,24
+ABC Foodmart - Flushing,dental care,Personal Care,17,21,1.21,ABC Modeled Household and Personal Care Supply,5,24,420.0,24
+ABC Foodmart - Astoria,zwieback,Bakery,23,28,1.61,Grocery Haulers Inc.,3,12,428.3,12
+ABC Foodmart - Astoria,meat spreads,Meat & Seafood,23,27,1.60,US Foods,7,6,431.3,6
+ABC Foodmart - Astoria,preservation products,Household & Cleaning,15,21,1.00,ABC Modeled Household and Personal Care Supply,7,24,450.0,24
+ABC Foodmart - Astoria,organic products,Pantry & Dry Goods,21,24,1.40,Driscoll Foods Food Service / Metropolitan Foods Inc.,5,12,450.0,12
+ABC Foodmart - Astoria,skin care,Personal Care,21,21,1.11,ABC Modeled General Merchandise Distributor,5,6,567.0,6
+ABC Foodmart - Astoria,canned fruit,Produce,25,29,1.30,Driscoll Foods Food Service / Metropolitan Foods Inc.,2,18,576.9,18
+ABC Foodmart - Astoria,soap,Personal Care,22,24,1.13,ABC Modeled Household and Personal Care Supply,3,24,586.7,24
+ABC Foodmart - Astoria,liver loaf,Meat & Seafood,37,37,1.85,DiCarlo Food Service,6,12,601.2,12
+ABC Foodmart - Flushing,syrup,Beverages,26,33,1.25,Baldor Specialty Foods,6,12,624.0,12
+ABC Foodmart - Flushing,male cosmetics,Personal Care,26,28,1.20,ABC Modeled General Merchandise Distributor,3,6,650.0,6
+ABC Foodmart - Astoria,organic sausage,Meat & Seafood,33,37,1.44,Whitsons Culinary Group,6,18,685.4,18
+ABC Foodmart - Flushing,frozen chicken,Meat & Seafood,26,30,1.00,Cardinal Foods,4,12,780.0,12

@@ -1,0 +1,4 @@
+﻿store_name,opened_date,days_until_opening,active_employees,scheduled_employees,planned_shifts,planned_purchase_orders,planned_suppliers,products_on_order,active_product_count,product_order_coverage_pct,inventory_product_records,currently_stocked_products,staffing_status,procurement_status,readiness_status
+ABC Foodmart - Williamsburg,2026-09-01,18,232,232,4640,3,3,33,157,21.02,157,0,STAFFING READY,PROCUREMENT GAP,STAFFING READY / PROCUREMENT GAP
+ABC Foodmart - Downtown Brooklyn,2026-10-01,48,253,253,5060,3,3,34,157,21.66,157,0,STAFFING READY,PROCUREMENT GAP,STAFFING READY / PROCUREMENT GAP
+ABC Foodmart - Bay Ridge,2026-11-01,79,244,244,4880,3,3,30,157,19.11,157,0,STAFFING READY,PROCUREMENT GAP,STAFFING READY / PROCUREMENT GAP

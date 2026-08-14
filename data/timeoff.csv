@@ -1,0 +1,310 @@
+timeoff_id,employee_id,leave_date,leave_type,status
+1,2,2026-08-08,Vacation,Approved
+2,7,2026-08-27,Sick Leave,Approved
+3,12,2026-08-10,Sick Leave,Approved
+4,27,2026-08-06,Vacation,Approved
+5,36,2026-08-14,Vacation,Approved
+6,42,2026-08-28,Sick Leave,Approved
+7,47,2026-08-17,Personal Leave,Approved
+8,58,2026-08-12,Personal Leave,Approved
+9,63,2026-08-10,Sick Leave,Approved
+10,74,2026-08-02,Vacation,Approved
+11,83,2026-08-15,Vacation,Approved
+12,84,2026-08-14,Personal Leave,Approved
+13,91,2026-08-03,Personal Leave,Approved
+14,95,2026-08-04,Personal Leave,Approved
+15,107,2026-08-16,Sick Leave,Approved
+16,113,2026-08-19,Sick Leave,Approved
+17,117,2026-08-16,Sick Leave,Approved
+18,125,2026-08-04,Personal Leave,Approved
+19,128,2026-08-11,Personal Leave,Approved
+20,133,2026-08-25,Sick Leave,Approved
+21,134,2026-08-06,Sick Leave,Approved
+22,140,2026-08-22,Vacation,Approved
+23,145,2026-08-02,Sick Leave,Approved
+24,151,2026-08-12,Personal Leave,Approved
+25,167,2026-08-10,Sick Leave,Approved
+26,174,2026-08-14,Vacation,Approved
+27,176,2026-08-07,Personal Leave,Approved
+28,179,2026-08-05,Vacation,Approved
+29,184,2026-08-08,Personal Leave,Approved
+30,193,2026-08-26,Vacation,Approved
+31,205,2026-08-28,Personal Leave,Approved
+32,207,2026-08-23,Personal Leave,Approved
+33,218,2026-08-11,Sick Leave,Approved
+34,221,2026-08-10,Personal Leave,Approved
+35,238,2026-08-16,Vacation,Approved
+36,243,2026-08-08,Personal Leave,Approved
+37,245,2026-08-16,Sick Leave,Approved
+38,253,2026-08-05,Vacation,Approved
+39,254,2026-08-27,Personal Leave,Approved
+40,258,2026-08-11,Personal Leave,Approved
+41,282,2026-08-25,Personal Leave,Approved
+42,283,2026-08-25,Personal Leave,Approved
+43,284,2026-08-21,Personal Leave,Approved
+44,287,2026-08-08,Sick Leave,Approved
+45,288,2026-08-02,Personal Leave,Approved
+46,298,2026-08-21,Personal Leave,Approved
+47,300,2026-08-04,Sick Leave,Approved
+48,302,2026-08-29,Vacation,Approved
+49,316,2026-08-09,Personal Leave,Approved
+50,331,2026-08-05,Personal Leave,Approved
+51,332,2026-08-24,Vacation,Approved
+52,334,2026-08-17,Vacation,Approved
+53,339,2026-08-08,Vacation,Approved
+54,343,2026-08-16,Sick Leave,Approved
+55,351,2026-08-13,Vacation,Approved
+56,352,2026-08-25,Vacation,Approved
+57,359,2026-08-13,Sick Leave,Approved
+58,377,2026-08-25,Personal Leave,Approved
+59,378,2026-08-19,Sick Leave,Approved
+60,384,2026-08-05,Sick Leave,Approved
+61,385,2026-08-06,Vacation,Approved
+62,387,2026-08-02,Sick Leave,Approved
+63,388,2026-08-14,Personal Leave,Approved
+64,389,2026-08-16,Personal Leave,Approved
+65,393,2026-08-30,Vacation,Approved
+66,397,2026-08-27,Vacation,Approved
+67,401,2026-08-05,Vacation,Approved
+68,405,2026-08-16,Vacation,Approved
+69,406,2026-08-09,Personal Leave,Approved
+70,419,2026-08-28,Vacation,Approved
+71,422,2026-08-09,Personal Leave,Approved
+72,423,2026-08-25,Sick Leave,Approved
+73,428,2026-08-18,Personal Leave,Approved
+74,429,2026-08-10,Personal Leave,Approved
+75,436,2026-08-22,Personal Leave,Approved
+76,442,2026-08-23,Personal Leave,Approved
+77,445,2026-08-03,Vacation,Approved
+78,448,2026-08-18,Sick Leave,Approved
+79,463,2026-08-15,Vacation,Approved
+80,464,2026-08-24,Vacation,Approved
+81,471,2026-08-30,Sick Leave,Approved
+82,482,2026-08-09,Vacation,Approved
+83,496,2026-08-06,Sick Leave,Approved
+84,499,2026-08-15,Sick Leave,Approved
+85,510,2026-08-02,Personal Leave,Approved
+86,514,2026-08-21,Personal Leave,Approved
+87,515,2026-08-25,Sick Leave,Approved
+88,516,2026-08-02,Vacation,Approved
+89,526,2026-08-13,Vacation,Approved
+90,527,2026-08-05,Sick Leave,Approved
+91,530,2026-08-28,Vacation,Approved
+92,536,2026-08-22,Personal Leave,Approved
+93,556,2026-08-08,Sick Leave,Approved
+94,560,2026-08-05,Personal Leave,Approved
+95,565,2026-08-09,Sick Leave,Approved
+96,567,2026-08-16,Sick Leave,Approved
+97,584,2026-08-04,Sick Leave,Approved
+98,592,2026-08-07,Vacation,Approved
+99,597,2026-08-03,Personal Leave,Approved
+100,599,2026-08-03,Vacation,Approved
+101,604,2026-08-16,Vacation,Approved
+102,608,2026-08-24,Sick Leave,Approved
+103,620,2026-08-29,Vacation,Approved
+104,621,2026-08-15,Sick Leave,Approved
+105,625,2026-08-24,Vacation,Approved
+106,626,2026-08-14,Personal Leave,Approved
+107,631,2026-08-01,Vacation,Approved
+108,635,2026-08-14,Sick Leave,Approved
+109,644,2026-08-26,Vacation,Approved
+110,645,2026-08-27,Vacation,Approved
+111,647,2026-08-18,Vacation,Approved
+112,662,2026-08-02,Vacation,Approved
+113,667,2026-08-27,Sick Leave,Approved
+114,669,2026-08-26,Personal Leave,Approved
+115,684,2026-08-19,Vacation,Approved
+116,691,2026-08-04,Vacation,Approved
+117,698,2026-08-24,Sick Leave,Approved
+118,701,2026-08-07,Personal Leave,Approved
+119,704,2026-08-17,Vacation,Approved
+120,705,2026-08-13,Personal Leave,Approved
+121,709,2026-08-25,Vacation,Approved
+122,727,2026-08-17,Personal Leave,Approved
+123,733,2026-08-26,Personal Leave,Approved
+124,752,2026-08-05,Personal Leave,Approved
+125,754,2026-08-25,Vacation,Approved
+126,757,2026-08-04,Sick Leave,Approved
+127,775,2026-08-29,Vacation,Approved
+128,784,2026-08-15,Vacation,Approved
+129,785,2026-08-26,Vacation,Approved
+130,791,2026-08-24,Sick Leave,Approved
+131,793,2026-08-18,Personal Leave,Approved
+132,807,2026-08-08,Vacation,Approved
+133,809,2026-08-20,Vacation,Approved
+134,813,2026-08-14,Vacation,Approved
+135,825,2026-08-18,Sick Leave,Approved
+136,836,2026-08-15,Sick Leave,Approved
+137,838,2026-08-15,Personal Leave,Approved
+138,843,2026-08-09,Sick Leave,Approved
+139,845,2026-08-17,Sick Leave,Approved
+140,846,2026-08-18,Personal Leave,Approved
+141,851,2026-08-19,Personal Leave,Approved
+142,855,2026-08-12,Vacation,Approved
+143,889,2026-08-10,Sick Leave,Approved
+144,894,2026-08-16,Personal Leave,Approved
+145,900,2026-08-06,Sick Leave,Approved
+146,909,2026-08-15,Sick Leave,Approved
+147,920,2026-08-25,Sick Leave,Approved
+148,922,2026-08-15,Sick Leave,Approved
+149,923,2026-08-19,Personal Leave,Approved
+150,930,2026-08-13,Vacation,Approved
+151,932,2026-08-24,Vacation,Approved
+152,933,2026-08-01,Sick Leave,Approved
+153,934,2026-08-10,Sick Leave,Approved
+154,936,2026-08-15,Sick Leave,Approved
+155,940,2026-08-30,Vacation,Approved
+156,951,2026-08-06,Vacation,Approved
+157,952,2026-08-20,Sick Leave,Approved
+158,957,2026-08-25,Vacation,Approved
+159,959,2026-08-12,Personal Leave,Approved
+160,960,2026-08-16,Personal Leave,Approved
+161,964,2026-08-04,Personal Leave,Approved
+162,970,2026-08-06,Sick Leave,Approved
+163,975,2026-08-30,Personal Leave,Approved
+164,976,2026-08-02,Personal Leave,Approved
+165,986,2026-08-12,Vacation,Approved
+166,987,2026-08-15,Sick Leave,Approved
+167,994,2026-08-05,Sick Leave,Approved
+168,1010,2026-08-25,Personal Leave,Approved
+169,1011,2026-08-29,Vacation,Approved
+170,1037,2026-08-28,Vacation,Approved
+171,1039,2026-08-29,Vacation,Approved
+172,1049,2026-08-12,Personal Leave,Approved
+173,1053,2026-08-05,Personal Leave,Approved
+174,1062,2026-08-04,Sick Leave,Approved
+175,1077,2026-08-25,Personal Leave,Approved
+176,1082,2026-08-10,Sick Leave,Approved
+177,1084,2026-08-25,Vacation,Approved
+178,1103,2026-08-13,Personal Leave,Approved
+179,1114,2026-08-18,Personal Leave,Approved
+180,1116,2026-08-21,Vacation,Approved
+181,1125,2026-08-22,Vacation,Approved
+182,1136,2026-08-24,Personal Leave,Approved
+183,1138,2026-08-11,Personal Leave,Approved
+184,1161,2026-08-29,Sick Leave,Approved
+185,1167,2026-08-15,Personal Leave,Approved
+186,1180,2026-08-16,Vacation,Approved
+187,1193,2026-08-27,Personal Leave,Approved
+188,1196,2026-08-07,Vacation,Approved
+189,1198,2026-08-17,Vacation,Approved
+190,1203,2026-08-20,Vacation,Approved
+191,1206,2026-08-24,Sick Leave,Approved
+192,1216,2026-08-24,Personal Leave,Approved
+193,1224,2026-08-20,Personal Leave,Approved
+194,1234,2026-08-03,Vacation,Approved
+195,1235,2026-08-27,Sick Leave,Approved
+196,1239,2026-08-10,Personal Leave,Approved
+197,1241,2026-08-10,Sick Leave,Approved
+198,1259,2026-08-14,Sick Leave,Approved
+199,1264,2026-08-23,Vacation,Approved
+200,1269,2026-08-18,Vacation,Approved
+201,1275,2026-08-08,Vacation,Approved
+202,1282,2026-08-18,Personal Leave,Approved
+203,1299,2026-08-27,Vacation,Approved
+204,1306,2026-08-09,Personal Leave,Approved
+205,1308,2026-08-24,Personal Leave,Approved
+206,1311,2026-08-04,Vacation,Approved
+207,1317,2026-08-25,Personal Leave,Approved
+208,1318,2026-08-18,Personal Leave,Approved
+209,1322,2026-08-17,Vacation,Approved
+210,1333,2026-08-22,Sick Leave,Approved
+211,1350,2026-08-26,Vacation,Approved
+212,1361,2026-08-07,Sick Leave,Approved
+213,1371,2026-08-29,Personal Leave,Approved
+214,1391,2026-08-21,Vacation,Approved
+215,1395,2026-08-08,Vacation,Approved
+216,1402,2026-08-11,Vacation,Approved
+217,1405,2026-08-05,Vacation,Approved
+218,1408,2026-08-17,Personal Leave,Approved
+219,1411,2026-08-01,Sick Leave,Approved
+220,1417,2026-08-29,Sick Leave,Approved
+221,1419,2026-08-17,Sick Leave,Approved
+222,1427,2026-08-11,Personal Leave,Approved
+223,1430,2026-08-22,Vacation,Approved
+224,1433,2026-08-14,Personal Leave,Approved
+225,1434,2026-08-07,Personal Leave,Approved
+226,1439,2026-08-22,Vacation,Approved
+227,1445,2026-08-04,Personal Leave,Approved
+228,1459,2026-08-21,Personal Leave,Approved
+229,1460,2026-08-18,Personal Leave,Approved
+230,1464,2026-08-22,Personal Leave,Approved
+231,1465,2026-08-05,Sick Leave,Approved
+232,1475,2026-08-24,Personal Leave,Approved
+233,1478,2026-08-26,Sick Leave,Approved
+234,1483,2026-08-17,Personal Leave,Approved
+235,1499,2026-08-19,Personal Leave,Approved
+236,1515,2026-08-09,Vacation,Approved
+237,1523,2026-08-19,Sick Leave,Approved
+238,1529,2026-08-29,Vacation,Approved
+239,1533,2026-08-17,Personal Leave,Approved
+240,1541,2026-08-18,Sick Leave,Approved
+241,1542,2026-08-05,Sick Leave,Approved
+242,1550,2026-08-25,Vacation,Approved
+243,1555,2026-08-08,Vacation,Approved
+244,1568,2026-08-01,Sick Leave,Approved
+245,1572,2026-08-01,Sick Leave,Approved
+246,1573,2026-08-20,Personal Leave,Approved
+247,1580,2026-08-27,Sick Leave,Approved
+248,1585,2026-08-30,Vacation,Approved
+249,1592,2026-08-02,Sick Leave,Approved
+250,1617,2026-08-05,Personal Leave,Approved
+251,1625,2026-08-11,Sick Leave,Approved
+252,1639,2026-08-30,Personal Leave,Approved
+253,1662,2026-08-04,Vacation,Approved
+254,1673,2026-08-03,Vacation,Approved
+255,1678,2026-08-12,Sick Leave,Approved
+256,1680,2026-08-10,Personal Leave,Approved
+257,1684,2026-08-09,Vacation,Approved
+258,1691,2026-08-15,Sick Leave,Approved
+259,1704,2026-08-06,Sick Leave,Approved
+260,1707,2026-08-17,Sick Leave,Approved
+261,1714,2026-08-26,Sick Leave,Approved
+262,1734,2026-08-16,Personal Leave,Approved
+263,1737,2026-08-05,Personal Leave,Approved
+264,1761,2026-08-17,Personal Leave,Approved
+265,1767,2026-08-17,Sick Leave,Approved
+266,1779,2026-08-28,Sick Leave,Approved
+267,1780,2026-08-02,Sick Leave,Approved
+268,1794,2026-08-26,Vacation,Approved
+269,1807,2026-08-24,Personal Leave,Approved
+270,1809,2026-08-29,Vacation,Approved
+271,1812,2026-08-21,Sick Leave,Approved
+272,1814,2026-08-27,Personal Leave,Approved
+273,1815,2026-08-03,Personal Leave,Approved
+274,1821,2026-08-06,Personal Leave,Approved
+275,1823,2026-08-23,Vacation,Approved
+276,1827,2026-08-14,Personal Leave,Approved
+277,1829,2026-08-06,Sick Leave,Approved
+278,1836,2026-08-09,Personal Leave,Approved
+279,1842,2026-08-25,Sick Leave,Approved
+280,1844,2026-08-01,Personal Leave,Approved
+281,1845,2026-08-30,Sick Leave,Approved
+282,1847,2026-08-22,Sick Leave,Approved
+283,1849,2026-08-12,Personal Leave,Approved
+284,1850,2026-08-15,Vacation,Approved
+285,1852,2026-08-13,Vacation,Approved
+286,1860,2026-08-25,Vacation,Approved
+287,1863,2026-08-08,Vacation,Approved
+288,1867,2026-08-03,Personal Leave,Approved
+289,1873,2026-08-03,Sick Leave,Approved
+290,1892,2026-08-13,Sick Leave,Approved
+291,1900,2026-08-02,Sick Leave,Approved
+292,1903,2026-08-04,Sick Leave,Approved
+293,1915,2026-08-16,Personal Leave,Approved
+294,1918,2026-08-18,Sick Leave,Approved
+295,1939,2026-08-21,Personal Leave,Approved
+296,1950,2026-08-01,Vacation,Approved
+297,1960,2026-08-10,Personal Leave,Approved
+298,1961,2026-08-25,Vacation,Approved
+299,1962,2026-08-03,Personal Leave,Approved
+300,1973,2026-08-08,Sick Leave,Approved
+301,1974,2026-08-03,Personal Leave,Approved
+302,1979,2026-08-11,Personal Leave,Approved
+303,1998,2026-08-16,Vacation,Approved
+304,1999,2026-08-18,Sick Leave,Approved
+305,2003,2026-08-02,Personal Leave,Approved
+306,2022,2026-08-19,Vacation,Approved
+307,2025,2026-08-02,Sick Leave,Approved
+308,2052,2026-08-15,Sick Leave,Approved
+309,2065,2026-08-07,Sick Leave,Approved

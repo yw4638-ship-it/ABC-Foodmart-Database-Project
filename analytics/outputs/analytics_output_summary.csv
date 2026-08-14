@@ -1,0 +1,13 @@
+﻿procedure_number,procedure_title,result_row_count,output_file,execution_status
+1,Monthly Store Sales and Month-over-Month Growth,48,procedure_01_monthly_store_sales_and_month_over_month_growth.csv,SUCCESS
+2,Store Operating Contribution with Estimated COGS,48,procedure_02_store_operating_contribution_with_estimated_cogs.csv,SUCCESS
+3,RFM Customer Segmentation,3898,procedure_03_rfm_customer_segmentation.csv,SUCCESS
+4,Frequently Bought-Together Product Pairs,411,procedure_04_frequently_bought_together_product_pairs.csv,SUCCESS
+5,Promotion-Window Basket Comparison,12,procedure_05_promotion_window_basket_comparison.csv,SUCCESS
+6,Category Revenue and Estimated Gross Margin,30,procedure_06_category_revenue_and_estimated_gross_margin.csv,SUCCESS
+7,Demand-Aware Replenishment Priority,166,procedure_07_demand_aware_replenishment_priority.csv,SUCCESS
+8,Supplier Delivery Scorecard,14,procedure_08_supplier_delivery_scorecard.csv,SUCCESS
+9,Near-Term Expiration Exposure,120,procedure_09_near_term_expiration_exposure.csv,SUCCESS
+10,Workforce Distribution and Modeled Attrition Rate,30,procedure_10_workforce_distribution_and_modeled_attrition_rate.csv,SUCCESS
+11,Attendance Reliability and Payroll Utilization,2,procedure_11_attendance_reliability_and_payroll_utilization.csv,SUCCESS
+12,Brooklyn Opening Readiness,3,procedure_12_brooklyn_opening_readiness.csv,SUCCESS
